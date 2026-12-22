@@ -11,7 +11,7 @@ This repository is ready to deploy to **Railway** as a single-instance Node.js 2
 1. Push this repository to GitHub.
 2. In Railway, click **New Project → Deploy from GitHub Repo** and select this repository.
 3. Railway reads `railway.json` automatically:
-   - **Build Command:** `npm ci && npm run build`
+   - **Build Command:** `bun install --frozen-lockfile && bun run build`
    - **Start Command:** `npm start` (runs `NODE_ENV=production node server.ts`)
    - **Healthcheck Path:** `/api/health`
    - **Replicas:** `1`
