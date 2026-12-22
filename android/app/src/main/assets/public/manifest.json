@@ -1,0 +1,19 @@
+{
+  "name": "DUO DINER",
+  "short_name": "DUO DINER",
+  "description": "A cozy 3D cooperative chibi cooking game designed for Android smartphones. Cook together. Grow together.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#fdf5e6",
+  "theme_color": "#fdf5e6",
+  "icons": [
+    {
+      "src": "/icon.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

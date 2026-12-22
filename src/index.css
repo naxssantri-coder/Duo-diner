@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    touch-action: none;
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    background-color: #fdf5e6;
+    color: #3f2b22;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: 'Fredoka', system-ui, -apple-system, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.game-panel {
+  background: rgba(255, 250, 240, 0.94);
+  border: 2px solid #e4d0b6;
+  box-shadow: 0 5px 0 rgba(121, 85, 62, 0.14), 0 10px 22px rgba(92, 59, 40, 0.12);
+}
+
+.game-btn-primary {
+  background: linear-gradient(180deg, #ff8f73 0%, #f26c4f 100%);
+  border: 2px solid #c94e36;
+  box-shadow: 0 5px 0 #b8422b, 0 10px 20px rgba(184, 66, 43, 0.25);
+  color: #fffdf8;
+  transition: transform 90ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 90ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 120ms ease;
+}
+
+.game-btn-primary:hover {
+  filter: brightness(1.04);
+}
+
+.game-btn-primary:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #b8422b, 0 3px 8px rgba(184, 66, 43, 0.22);
+}
+
+.game-btn-secondary {
+  background: #fffaf0;
+  border: 2px solid #d9c2a3;
+  box-shadow: 0 3px 0 #c9ae8c;
+  color: #4f362a;
+  transition: transform 90ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 90ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 120ms ease;
+}
+
+.game-btn-secondary:hover {
+  background: #fff4df;
+}
+
+.game-btn-secondary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #c9ae8c;
+}
+
+.game-btn-mint {
+  background: linear-gradient(180deg, #6dc9aa 0%, #48ae8c 100%);
+  border: 2px solid #308568;
+  box-shadow: 0 5px 0 #266c54, 0 10px 18px rgba(38, 108, 84, 0.24);
+  color: #fbfffd;
+  transition: transform 90ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 90ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 120ms ease;
+}
+
+.game-btn-mint:hover {
+  filter: brightness(1.04);
+}
+
+.game-btn-mint:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #266c54, 0 3px 8px rgba(38, 108, 84, 0.2);
+}
+
+.game-btn-disabled {
+  background: #efe5d6;
+  border: 2px solid #d8c6b0;
+  box-shadow: 0 3px 0 #cbb69c;
+  color: #967e6a;
+}
